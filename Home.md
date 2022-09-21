@@ -23,17 +23,19 @@ Note 2: Rは複数のバージョンを共存できます。
 
 ### Microsoft R Open版のインストール
 MicrosoftがIntel Math Kernel Libraryを用いてビルドしたハイパフォーマンス版です。
-Intel版のPC等で計算性能の向上が見込まれます。
+Intel版のPC等で特に線形計算の演算性能の向上が見込まれます。
 
 現在ではバージョン4.0.2がリリースされています。
 
 公式サイト： https://mran.microsoft.com/open
 
-もしくは以下のコマンドラインでインストールができます。
+から、ダウンロード・インストールする、もしくは以下のコマンドラインでインストールができます。
 
 `winget install Microsoft.ROpen`
 
 ## R Studioのインストール
+Note: Windows版Rのバージョン4.2以降を使用する場合は、その対応を済ませた最新バージョンのインストールをお勧めします。
+
 R StudioはRでのデフォルトの開発環境です。Open Source Editionをダウンロードしてインストールします。
 
 公式サイト: https://www.rstudio.com/products/rstudio/ 

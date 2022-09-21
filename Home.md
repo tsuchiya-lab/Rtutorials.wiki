@@ -16,8 +16,8 @@ Welcome to the Rtutorials wiki!
   最新版テキストのpdfがダウンロードできます。Rによる計算例も多数あります。
 
 * [The Element of Statistical Learning](https://hastie.su.domains/ElemStatLearn/)\
-  https://www.amazon.co.jp/dp/0387848576 の公式ページです。
-　最新版テキストのpdfがダウンロードできます。"An Introduction to Statistical Learning"の発展版です。
+  https://www.amazon.co.jp/dp/0387848576/ の公式ページです。
+  最新版テキストのpdfがダウンロードできます。"An Introduction to Statistical Learning"の発展版です。
 
 　
 

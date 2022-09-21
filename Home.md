@@ -12,7 +12,7 @@ Welcome to the Rtutorials wiki!
 
 ## 文献リンク
 * [An Introduction to Statistical Learning](https://www.statlearning.com/)\
-  https://www.amazon.co.jp//dp/1071614177/ の公式ページです。
+  https://www.amazon.co.jp/dp/1071614177/ の公式ページです。
   最新版テキストのpdfがダウンロードできます。Rによる計算例も多数あります。
 
 * [The Element of Statistical Learning](https://hastie.su.domains/ElemStatLearn/)\

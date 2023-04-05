@@ -1,8 +1,7 @@
-# macOS版Rのインストール
 
-## R言語のインストール
+# R言語のインストール
 
-### 公式版インストール
+## 公式版インストール
 
 ターミナルを開いて
 
@@ -16,12 +15,12 @@
 [ARM版バージョン4.2.3  macOS 11+](https://cran.r-project.org/bin/macosx/big-sur-arm64/base/R-4.2.3-arm64.pkg)、 または、[Intel版バージョン4.2.3  macOS 10.13+](https://cran.r-project.org/bin/macosx/base/R-4.2.3.pkg) のいずれかをダウンロードしてインストールします。
 
 
-## R Studioのインストール
+# RStudioのインストール
 
-R StudioはRでのデフォルトの統合開発環境(IDE)です。
+RStudioはRでのデフォルトの統合開発環境(IDE)です。
 macOSのバージョンによってインストール方法が異なるので注意してください。
 
-### macOS 11以上
+## macOS 11以上
 ターミナルで
 
 `brew install --cask rstudio`
@@ -29,7 +28,7 @@ macOSのバージョンによってインストール方法が異なるので注
 でインストールするか、
 公式サイト: https://www.rstudio.com/products/rstudio/ から [Open Source Edition 2023.03 macOS 11+](https://download1.rstudio.org/electron/macos/RStudio-2023.03.0-386.dmg) をダウンロードして、ダウンロードファイルをクリックして開き、その中にあるRStudioのアイコンをApplicationのアイコンにドラッグしてインストールします。
 
-### macOS 10
+## macOS 10
 
 [2022.07 for x86_64](https://s3.amazonaws.com/rstudio-ide-build/desktop/macos/RStudio-2022.07.2-576.dmg) をダウンロードして、ダウンロードファイルをクリックして開き、その中のRStudioのアイコンをApplicationのアイコンにドラッグしてインストールします。
 

@@ -27,7 +27,7 @@ macOSのバージョンによってインストール方法が異なるので注
 
 とインストールするか、
 公式サイト: https://www.rstudio.com/products/rstudio/ から [Open Source Edition 2023.03 macOS 11+](https://download1.rstudio.org/electron/macos/RStudio-2023.03.0-386.dmg) をダウンロードして、ダウンロードファイルをクリックして開き、その中にあるRStudioのアイコンをApplicationのアイコンにドラッグしてインストールします。
-[[File:img/rstudio1a.png]]
+<!-- [[File:img/rstudio1a.png||]] -->
 ## macOS 10
 
 [2022.07 for x86_64](https://s3.amazonaws.com/rstudio-ide-build/desktop/macos/RStudio-2022.07.2-576.dmg) をダウンロードして、ダウンロードファイルをクリックして開き、その中のRStudioのアイコンをApplicationのアイコンにドラッグしてインストールします。

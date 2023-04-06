@@ -47,3 +47,6 @@ xcodeがインストール済みであれば、以下のコマンドをターミ
 * `cp /usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib /Applications/RStudio.app/Contents/Frameworks/`
 * `cp /usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib /Applications/RStudio.app/Contents/Frameworks/`
 
+過去バージョン
+* [2022.02 for x86_64](https://s3.amazonaws.com/rstudio-ide-build/desktop/macos/RStudio-2022.02.4-500.dmg)
+* [2021.09 for x86_64](https://s3.amazonaws.com/rstudio-ide-build/desktop/macos/RStudio-2021.09.4-403.dmg)

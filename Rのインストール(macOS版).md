@@ -3,6 +3,10 @@
 
 ## 公式版インストール
 
+homebrew　のインストール：
+
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
+
 ターミナルを開いて
 
 `brew install r`
